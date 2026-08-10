@@ -76,3 +76,9 @@ produce equivalent databases.
 `getUsersWithTaskCounts` uses a `LEFT JOIN` specifically so that a user with
 zero tasks (Eve, in the seed data) still appears in the result with a count
 of `0` — matching Week 6's query 3 exactly.
+
+## Verified
+Migration ran clean against an empty database. Seed script populated all
+required volumes. All 6 query functions cross-checked against Week 6 SQL —
+results match exactly, including zero-task users (Eve) and overdue task
+filtering.
